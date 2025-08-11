@@ -1,0 +1,24 @@
+:root{
+  --accent:#0b74ff;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --muted:#556;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--muted)}
+.hero{background:linear-gradient(90deg,var(--accent),#6fb1ff);color:white;padding:40px 0;text-align:center}
+.hero-inner{max-width:900px;margin:0 auto}
+.name{font-size:2rem;margin:0}
+.dept{margin:4px 0 0;opacity:0.95}
+.container{max-width:900px;margin:24px auto;padding:0 16px}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(20,20,40,0.06);margin-bottom:16px}
+.skills-list{display:flex;gap:10px;list-style:none;padding:0;margin:8px 0}
+.skills-list li{background:#eef6ff;padding:8px 12px;border-radius:999px;font-weight:600}
+.contact-form{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.contact-form input,.contact-form textarea{padding:10px;border-radius:8px;border:1px solid #e6eefc}
+.contact-form button{background:var(--accent);color:#fff;border:none;padding:10px;border-radius:8px;cursor:pointer}
+.footer{text-align:center;padding:20px 0;color:#889}
+@media(min-width:800px){
+  .skills-list{gap:14px}
+  .name{font-size:2.6rem}
+}
